@@ -1,6 +1,12 @@
 ﻿# Voice Agent
 
-Production-oriented MVP for a personal AI voice agent.
+Early MVP of a personal AI voice agent for inbound calls.
+
+## Status
+
+Early MVP, work in progress. The data model, the REST API, the database migrations and the Docker setup are in place. Speech processing is not implemented yet: the provider modules for voice, speech-to-text, text-to-speech, the language model, calendar booking and notifications are still empty, and the n8n workflows are not part of the repository yet.
+
+The points under MVP Focus describe the planned scope, not finished features.
 
 ## Structure
 
